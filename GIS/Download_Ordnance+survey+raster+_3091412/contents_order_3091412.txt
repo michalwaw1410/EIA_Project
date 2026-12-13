@@ -1,0 +1,131 @@
+********************************************************************
+
+EDINA DIGIMAP:
+
+DIGITAL DATA SUPPLY
+
+********************************************************************
+
+
+This data is distributed under licence by:
+
+    EDINA
+    University of Edinburgh
+    https://edina.ac.uk
+
+    Tel:    0131 650 3302
+    Fax:    0131 650 3308
+    Email:  digimap@ed.ac.uk
+		
+
+
+---------------------------------------------------------
+
+CONTENTS
+
+You will have received the data files listed below, each product and area has
+its own folder. Note that each data folder contains a conditions.txt file
+which states the conditions for use of the data within. These conditions can
+vary between different data products.
+
+
+
+-------------------------------------------------------------------------------
+Folder:           raster-50k_6608041
+Extent:           185624.468732115, 618344.1451773441 - 209475.43519471498, 653505.9301239166
+Date Ordered:     12 December 2026 at 17:40:57
+Product:          1:50 000 Scale Colour Raster
+Version:          September 2026
+Format:           TIFF
+Theme:            N/A
+Area:             5 tiles
+Tiles:
+ 
+Tile Name:        nr82_clipped
+Extent:           185624.468732115, 620000.0 - 200000.0, 640000.0
+Last Amended:     13 July 2026
+  
+Tile Name:        nr84_clipped
+Extent:           185624.468732115, 640000.0 - 200000.0, 653505.9301239166
+Last Amended:     13 July 2026
+  
+Tile Name:        ns00_clipped
+Extent:           200000.0, 618344.1451773441 - 209475.43519471498, 620000.0
+Last Amended:     13 July 2026
+  
+Tile Name:        ns02_clipped
+Extent:           200000.0, 620000.0 - 209475.43519471498, 640000.0
+Last Amended:     13 July 2026
+  
+Tile Name:        ns04_clipped
+Extent:           200000.0, 640000.0 - 209475.43519471498, 653505.9301239166
+Last Amended:     13 July 2026
+  
+The tiles listed above have been combined to create raster-50k_6608041.tif.
+  -------------------------------------------------------------------------------
+Folder:           raster-25k_6608040
+Extent:           185624.468732115, 618344.1451773441 - 209475.43519471498, 653505.9301239166
+Date Ordered:     12 December 2026 at 17:40:57
+Product:          1:25 000 Scale Colour Raster
+Version:          September 2026
+Format:           TIFF
+Theme:            N/A
+Area:             14 tiles
+Tiles:
+ 
+Tile Name:        nr82_clipped
+Extent:           185624.468732115, 620000.0 - 190000.0, 630000.0
+Last Amended:     28 July 2026
+  
+Tile Name:        nr83_clipped
+Extent:           185624.468732115, 630000.0 - 190000.0, 640000.0
+Last Amended:     28 July 2026
+  
+Tile Name:        nr84_clipped
+Extent:           185624.468732115, 640000.0 - 190000.0, 650000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        nr85_clipped
+Extent:           185624.468732115, 650000.0 - 190000.0, 653505.9301239166
+Last Amended:     22 May 2026
+  
+Tile Name:        nr91_clipped
+Extent:           190000.0, 618344.1451773441 - 200000.0, 620000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        nr92
+Extent:           190000.0, 620000.0 - 200000.0, 630000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        nr93
+Extent:           190000.0, 630000.0 - 200000.0, 640000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        nr94
+Extent:           190000.0, 640000.0 - 200000.0, 650000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        nr95_clipped
+Extent:           190000.0, 650000.0 - 200000.0, 653505.9301239166
+Last Amended:     22 May 2026
+  
+Tile Name:        ns01_clipped
+Extent:           200000.0, 618344.1451773441 - 209475.43519471498, 620000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        ns02_clipped
+Extent:           200000.0, 620000.0 - 209475.43519471498, 630000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        ns03_clipped
+Extent:           200000.0, 630000.0 - 209475.43519471498, 640000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        ns04_clipped
+Extent:           200000.0, 640000.0 - 209475.43519471498, 650000.0
+Last Amended:     22 May 2026
+  
+Tile Name:        ns05_clipped
+Extent:           200000.0, 650000.0 - 209475.43519471498, 653505.9301239166
+Last Amended:     22 May 2026
+     

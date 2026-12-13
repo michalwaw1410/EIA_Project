@@ -1,0 +1,2 @@
+# Data in 'data' folder are segregated by sampling groups. In each group folder there is an Excel with two sheets: associated occurences and sampling events.
+#There are also CSV files with separated data from each sheet (associated occurences a.d sampling events)
